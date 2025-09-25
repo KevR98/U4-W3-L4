@@ -4,6 +4,11 @@
              version="2.2"
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xlm/ns/persistence/persistence_2_2.xsd">
     <persistence-unit name="U4-W3-L4pu">
+        <class>kevinramil.Entities.Evento</class>
+        <class>kevinramil.Entities.PartitaDiCalcio</class>
+        <class>kevinramil.Entities.GaraDiAtletica</class>
+        <class>kevinramil.Entities.Persona</class>
+        <class>kevinramil.Entities.Concerto</class>
         <properties>
             <property name="javax.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/U4-W3-L4"/>
             <property name="javax.persistence.jdbc.user" value="postgres"/>
